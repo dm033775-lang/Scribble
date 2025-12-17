@@ -1,0 +1,10 @@
+*.sqlite*
+/node_modules
+/vendor
+.env
+.env.*
+/storage/*.key
+/storage/app/*
+/storage/framework/*
+/storage/logs/*
+/public/storage

@@ -1,0 +1,14 @@
+.pagination {
+    display: inline-flex !important;
+    gap: 4px;
+}
+
+.page-item {
+    display: inline-flex !important;
+}
+
+.page-link {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+}
